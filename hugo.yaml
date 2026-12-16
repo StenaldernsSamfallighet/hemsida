@@ -19,6 +19,9 @@ menu:
     - name: Kontakt
       pageRef: /kontakt
       weight: 4
+    - name: Admin
+      pageRef: /styrelsen
+      weight: 5
 
 params:
   socialIcons:
