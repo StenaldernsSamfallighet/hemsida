@@ -1,5 +1,6 @@
 ---
-date: "2026-12-16T21:35:40+00:00"
+author: stenaldern.com
+date: "2026-12-16T21:35:40+01:00"
 title: Styrelsen Info
 url: /styrelsen
 ---
